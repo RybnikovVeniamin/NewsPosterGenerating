@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "displayDate": "NOV 29, 2026",
+  "bottomWord": "BACKLASH",
+  "stories": [
+    {
+      "id": 3,
+      "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "description": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+      "mainLocation": {
+        "name": "NEW YORK CITY, UNITED STATES",
+        "lat": 40.7127281,
+        "lng": -74.0060152
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906"
+    },
+    {
+      "id": 4,
+      "headline": "Burnham's No 10 influencer row shows reach matters",
+      "description": "Backlash over Max Balegde's video raises questions about whether Burnham's strategy went too far.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 42,
+      "color": "#34c759",
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": 5,
+      "headline": "Albania police, protesters clash as thousands rally against the government",
+      "description": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
+      "mainLocation": {
+        "name": "TIRANA, ALBANIA",
+        "lat": 41.3283781,
+        "lng": 19.8179825
+      },
+      "intensity": 45,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0ae0a1-1795874977.jpg?resize=1200%2C630"
+    },
+    {
+      "id": 7,
+      "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+      "mainLocation": {
+        "name": "KUWAIT CITY, KUWAIT",
+        "lat": 29.3796532,
+        "lng": 47.9734174
+      },
+      "intensity": 72,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0855ffcdbc7-1795708415.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 8,
+      "headline": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "description": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+      "mainLocation": {
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0aae5963eb4-1795862105.jpg?resize=1920%2C1440"
+    }
+  ]
+}

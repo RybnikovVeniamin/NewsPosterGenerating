@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-30",
+  "displayDate": "NOV 30, 2026",
+  "bottomWord": "RECKONING",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "description": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "mainLocation": {
+        "name": "STARBASE, UNITED STATES",
+        "lat": 25.9914611,
+        "lng": -97.1829783
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "description": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+      "mainLocation": {
+        "name": "QUETTA, PAKISTAN",
+        "lat": 30.1916268,
+        "lng": 67.0007561
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "description": "Two hold a ‘businesslike’ meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 45,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "Spain votes as housing costs rise and far right seeks a role in government, in photos",
+      "description": "Spaniards are voting in a national election as rising housing costs leave many young people struggling to afford a home.",
+      "mainLocation": {
+        "name": "MADRID, SPAIN",
+        "lat": 40.416782,
+        "lng": -3.703507
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://apnews.com/photo-gallery/spain-election-photos-d309a8dc41409c9a52478b0906c20be7",
+      "imageUrl": "https://dims.apnews.com/dims4/default/ba45d77/2147483647/strip/false/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb6%2Fe3%2F3ffd1a0dd64434439a61e8a5a57f%2F896c3894a1bc4cab9a2b6834560a01b2"
+    },
+    {
+      "id": 7,
+      "headline": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "description": "Human rights groups call Noack’s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "mainLocation": {
+        "name": "GUATEMALA CITY, GUATEMALA",
+        "lat": 14.6416142,
+        "lng": -90.5132836
+      },
+      "intensity": 45,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3695-1795962517.jpg?resize=1920%2C1440"
+    }
+  ]
+}

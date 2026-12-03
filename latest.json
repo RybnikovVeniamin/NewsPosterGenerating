@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-02",
-  "displayDate": "DEC 2, 2026",
-  "bottomWord": "RESISTANCE",
+  "date": "2026-12-03",
+  "displayDate": "DEC 3, 2026",
+  "bottomWord": "PRECARITY",
   "stories": [
     {
       "id": 1,
-      "headline": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
-      "description": "The Adis in Arunachal Pradesh say the 290-metre high power project will submerge their villages and displace thousands.",
+      "headline": "US Supreme Court to hear cases against assault weapon bans: What we know",
+      "description": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
       "mainLocation": {
-        "name": "ITANAGAR, INDIA",
-        "lat": 27.0979659,
-        "lng": 93.6237291
-      },
-      "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2025/09/AFP__20250930__73J34XM__v2__HighRes__TopshotIndiaChinaWaterEnvironment-1759220669.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 3,
-      "headline": "North Korea’s Kim Jong Un travels to China for first state visit",
-      "description": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
-      "mainLocation": {
-        "name": "BEIJING, CHINA",
-        "lat": 39.9057136,
-        "lng": 116.3912972
-      },
-      "intensity": 72,
-      "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T213823Z_658158370_RC2LYOAWH3UH_RTRMADP_3_CHINA-NORTHKOREA-1796088624.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 4,
-      "headline": "Schumer and Van Hollen face off to become Senate Democratic leader",
-      "description": "Senate Democrats vote in secret on whether Schumer keeps his post or Van Hollen takes over as leader.",
-      "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
+        "name": "WASHINGTON, D.C., UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
-      "intensity": 45,
-      "color": "#34c759",
-      "url": "https://apnews.com/article/schumer-van-hollen-senate-democrats-cd7901af20eab71fd9a282c3a7d665c4",
-      "imageUrl": "https://dims.apnews.com/dims4/default/e1dcd2c/2147483647/strip/false/crop/5000x3333+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F47%2F29%2Fd8e7c44ce40f229517a2ecb45c9e%2F20106809f2a4482eb3fc877e20882a45"
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f427942ec9-1796162169.jpg?resize=1920%2C1440"
     },
     {
-      "id": 6,
-      "headline": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
-      "description": "Over 900 sub-postmasters were wrongly prosecuted due to faulty Horizon computer data.",
+      "id": 4,
+      "headline": "Greek students solve housing problems by becoming ‘refugees’",
+      "description": "A century-old refugee housing estate is coming back to life as Greek property rentals soar out of reach of students.",
+      "mainLocation": {
+        "name": "ATHENS, GREECE",
+        "lat": 37.9755648,
+        "lng": 23.7348324
+      },
+      "intensity": 42,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_1073-1796049571.jpeg?resize=1920%2C1440"
+    },
+    {
+      "id": 7,
+      "headline": "Britons advised to open second bank account in case of cyber attack",
+      "description": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
       "mainLocation": {
         "name": "LONDON, UNITED KINGDOM",
         "lat": 51.5074456,
         "lng": -0.1277653
       },
       "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/db3b/live/0ac557a0-ed39-11f1-99b6-a35a62fa4264.jpg"
+      "color": "#ff6b35",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "id": 8,
-      "headline": "Canada says some websites may go offline amid ‘AI-enabled’ cyberattacks",
-      "description": "Some public services could be temporarily suspended following attacks, Office of the Chief Information Officer says",
+      "headline": "UAE withdraws from Quad group set up to end war in Sudan",
+      "description": "The four-country Quad ⁠group set up to end the war in Sudan also included the US, Saudi Arabia, and Egypt.",
       "mainLocation": {
-        "name": "OTTAWA, CANADA",
-        "lat": 45.4208777,
-        "lng": -75.6901106
+        "name": "ABU DHABI, UNITED ARAB EMIRATES",
+        "lat": 24.4538352,
+        "lng": 54.3774014
       },
-      "intensity": 55,
+      "intensity": 58,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2017-03-22T000000Z_1837121983_RC1977AD0020_RTRMADP_3_CANADA-BUDGET-1796097751.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b0fdc2e61-1796201518.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 9,
+      "headline": "Israeli opposition leader Eisenkot on the verge of forming new government",
+      "description": "Opposition leader Gadi Eisenkot appears close to forming a government and ousting Netanyahu.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 72,
+      "color": "#34c759",
+      "url": "https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83",
+      "imageUrl": "https://dims.apnews.com/dims4/default/0715dc4/2147483647/strip/false/crop/2596x1731+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe3%2F95%2F268fcf8d55766a2b30c50b0399a7%2F6dd4ab72bfde45dd83ec57ad49247915"
     }
   ]
 }

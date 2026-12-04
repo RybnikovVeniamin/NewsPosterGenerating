@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "displayDate": "DEC 4, 2026",
+  "bottomWord": "EXPOSURE",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
+      "description": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+      "mainLocation": {
+        "name": "PARIS, FRANCE",
+        "lat": 48.8534951,
+        "lng": 2.3483915
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "Five hundred international troops to deploy to Gaza ‘within two months’",
+      "description": "The International Stabilization Force will include peacekeeping troops from several countries.",
+      "mainLocation": {
+        "name": "GAZA CITY, PALESTINE",
+        "lat": 31.5220547,
+        "lng": 34.451318
+      },
+      "intensity": 68,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119d7e5db4-1796316542.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "AI and quantum computing could threaten online security and encryption",
+      "description": "Advances in quantum computing and AI could break the encryption that protects banking and messages.",
+      "mainLocation": null,
+      "intensity": 55,
+      "color": "#5ac8fa",
+      "url": "https://apnews.com/article/ai-security-explainer-encryption-quantum-computing-2abd0d6d062496d3c2d1f77365bb1893",
+      "imageUrl": "https://dims.apnews.com/dims4/default/507907e/2147483647/strip/false/crop/3127x2085+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbd%2F65%2F8df40344ebc1c333537f6bccd1d2%2F2c032c42ebd540eaa187fcd37d8468b3"
+    },
+    {
+      "id": 7,
+      "headline": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
+      "description": "US curbs UAE branches of Pakistan’s UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 55,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9CD8NQ__v1__HighRes__PakistanUsBankingSanctions-1796298651.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 8,
+      "headline": "EU regulator: Meta breached the Digital Services Act over scam ads on Facebook and Instagram",
+      "description": "The EU warned Meta to overhaul its handling of scam ads on Facebook and Instagram or face a fine.",
+      "mainLocation": {
+        "name": "BRUSSELS, BELGIUM",
+        "lat": 50.8467372,
+        "lng": 4.352493
+      },
+      "intensity": 58,
+      "color": "#ffb800",
+      "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774",
+      "imageUrl": "https://dims.apnews.com/dims4/default/8332f7c/2147483647/strip/false/crop/6263x4175+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F77%2Ff1%2Fdbc9e0e5771f63fce099c5596162%2F2101d060563b4cedbaee9bd8227e4cfb"
+    }
+  ]
+}

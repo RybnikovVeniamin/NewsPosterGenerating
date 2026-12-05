@@ -1,73 +1,77 @@
 {
-  "date": "2026-12-04",
-  "displayDate": "DEC 4, 2026",
-  "bottomWord": "EXPOSURE",
+  "date": "2026-12-05",
+  "displayDate": "DEC 5, 2026",
+  "bottomWord": "INCURSION",
   "stories": [
     {
       "id": 1,
-      "headline": "Le Pen vows to revoke France’s recognition of Palestinian state if elected",
-      "description": "Polls position far-right Marine Le Pen as the frontrunner in France’s 2027 presidential election.",
+      "headline": "Israeli army kills at least four people near southern Syria buffer zone",
+      "description": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
       "mainLocation": {
-        "name": "PARIS, FRANCE",
-        "lat": 48.8534951,
-        "lng": 2.3483915
+        "name": "QUNEITRA, SYRIA",
+        "lat": 33.1622362,
+        "lng": 35.9002857
       },
-      "intensity": 55,
+      "intensity": 45,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119e4486b2-1796316740.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b12e7c4e3c7-1796401093.jpg?resize=1920%2C1440"
     },
     {
       "id": 2,
-      "headline": "Five hundred international troops to deploy to Gaza ‘within two months’",
-      "description": "The International Stabilization Force will include peacekeeping troops from several countries.",
+      "headline": "Chancellor confirms £1.2bn miners' pension cash move",
+      "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
       "mainLocation": {
-        "name": "GAZA CITY, PALESTINE",
-        "lat": 31.5220547,
-        "lng": 34.451318
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
       },
-      "intensity": 68,
+      "intensity": 42,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b119d7e5db4-1796316542.jpg?resize=1920%2C1440"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cf47/live/82a3cdd0-f002-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "id": 3,
+      "headline": "Jet drops leaflets over Havana that call for free elections in Cuba",
+      "description": "President Miguel Diaz-Canal decried the incident as ‘escalating aggression against Cuba’.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 52,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261104__D6FY7KG__v1__HighRes__CubaEconomyPetrol-1796401238.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+      "description": "Haunted by October 7, the Gaza war and domestic division, Israel’s longest-serving leader faces his toughest reckoning.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 62,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440"
     },
     {
       "id": 5,
-      "headline": "AI and quantum computing could threaten online security and encryption",
-      "description": "Advances in quantum computing and AI could break the encryption that protects banking and messages.",
-      "mainLocation": null,
-      "intensity": 55,
-      "color": "#5ac8fa",
-      "url": "https://apnews.com/article/ai-security-explainer-encryption-quantum-computing-2abd0d6d062496d3c2d1f77365bb1893",
-      "imageUrl": "https://dims.apnews.com/dims4/default/507907e/2147483647/strip/false/crop/3127x2085+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbd%2F65%2F8df40344ebc1c333537f6bccd1d2%2F2c032c42ebd540eaa187fcd37d8468b3"
-    },
-    {
-      "id": 7,
-      "headline": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-      "description": "US curbs UAE branches of Pakistan’s UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
+      "headline": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+      "description": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
       "mainLocation": {
         "name": "WASHINGTON, UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
       "intensity": 55,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9CD8NQ__v1__HighRes__PakistanUsBankingSanctions-1796298651.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 8,
-      "headline": "EU regulator: Meta breached the Digital Services Act over scam ads on Facebook and Instagram",
-      "description": "The EU warned Meta to overhaul its handling of scam ads on Facebook and Instagram or face a fine.",
-      "mainLocation": {
-        "name": "BRUSSELS, BELGIUM",
-        "lat": 50.8467372,
-        "lng": 4.352493
-      },
-      "intensity": 58,
-      "color": "#ffb800",
-      "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774",
-      "imageUrl": "https://dims.apnews.com/dims4/default/8332f7c/2147483647/strip/false/crop/6263x4175+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F77%2Ff1%2Fdbc9e0e5771f63fce099c5596162%2F2101d060563b4cedbaee9bd8227e4cfb"
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440"
     }
   ]
 }

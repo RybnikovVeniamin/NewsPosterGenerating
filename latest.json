@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-05",
-  "displayDate": "DEC 5, 2026",
-  "bottomWord": "INCURSION",
+  "date": "2026-12-06",
+  "displayDate": "DEC 6, 2026",
+  "bottomWord": "DEFIANCE",
   "stories": [
     {
       "id": 1,
-      "headline": "Israeli army kills at least four people near southern Syria buffer zone",
-      "description": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+      "headline": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "description": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
       "mainLocation": {
-        "name": "QUNEITRA, SYRIA",
-        "lat": 33.1622362,
-        "lng": 35.9002857
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
       },
-      "intensity": 45,
+      "intensity": 55,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b12e7c4e3c7-1796401093.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440"
     },
     {
       "id": 2,
-      "headline": "Chancellor confirms £1.2bn miners' pension cash move",
-      "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "headline": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "description": "Economic hardship and stalled democratic reforms weigh on voters.",
       "mainLocation": {
-        "name": "LONDON, UNITED KINGDOM",
-        "lat": 51.5074456,
-        "lng": -0.1277653
+        "name": "BANJUL, GAMBIA",
+        "lat": 13.4410165,
+        "lng": -16.5627509
       },
-      "intensity": 42,
+      "intensity": 45,
       "color": "#ff6b35",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cf47/live/82a3cdd0-f002-11f1-99a1-253766e7ad8b.png"
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9938-1-1796489431.jpg?resize=1920%2C1440"
     },
     {
       "id": 3,
-      "headline": "Jet drops leaflets over Havana that call for free elections in Cuba",
-      "description": "President Miguel Diaz-Canal decried the incident as ‘escalating aggression against Cuba’.",
+      "headline": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+      "description": "The incident marks the first reported threat against the country’s opposition since Machado’s return in October.",
       "mainLocation": {
-        "name": "HAVANA, CUBA",
-        "lat": 23.135305,
-        "lng": -82.3589631
+        "name": "CARACAS, VENEZUELA",
+        "lat": 10.5060934,
+        "lng": -66.9146008
       },
-      "intensity": 52,
+      "intensity": 45,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261104__D6FY7KG__v1__HighRes__CubaEconomyPetrol-1796401238.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b142ed030-1796484816.jpg?resize=1920%2C1440"
     },
     {
       "id": 4,
-      "headline": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-      "description": "Haunted by October 7, the Gaza war and domestic division, Israel’s longest-serving leader faces his toughest reckoning.",
-      "mainLocation": {
-        "name": "JERUSALEM, ISRAEL",
-        "lat": 31.7788472,
-        "lng": 35.2257856
-      },
-      "intensity": 62,
-      "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ad22d448f-1792159044.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 5,
-      "headline": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-      "description": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+      "headline": "At Supreme Court, a small town's name transports a reporter back 4 decades",
+      "description": "A Supreme Court mention of Colfax, La., reminded an AP reporter of his work there 40 years ago.",
       "mainLocation": {
         "name": "WASHINGTON, UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
+      "intensity": 40,
+      "color": "#34c759",
+      "url": "https://apnews.com/article/racial-massacre-colfax-supreme-court-assault-weapons-91785dd3b8876177f2556473337557f6",
+      "imageUrl": "https://dims.apnews.com/dims4/default/40494e7/2147483647/strip/false/crop/5819x3273+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fda%2F86%2F75363b72d2a528019e1c2b8e4a26%2Fd3148cdcf53c45a59d528208e0ec2bc8"
+    },
+    {
+      "id": 5,
+      "headline": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+      "description": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
       "intensity": 55,
       "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12df64-1796398948.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b141d40612c-1796480320.jpg?resize=1920%2C1440"
     }
   ]
 }

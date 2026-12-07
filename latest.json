@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-06",
-  "displayDate": "DEC 6, 2026",
-  "bottomWord": "DEFIANCE",
+  "date": "2026-12-07",
+  "displayDate": "DEC 7, 2026",
+  "bottomWord": "MISFIRE",
   "stories": [
     {
       "id": 1,
-      "headline": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "description": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-      "mainLocation": {
-        "name": "BEIRUT, LEBANON",
-        "lat": 33.8892265,
-        "lng": 35.5025585
-      },
-      "intensity": 55,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 2,
-      "headline": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "description": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "headline": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+      "description": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
       "mainLocation": {
         "name": "BANJUL, GAMBIA",
         "lat": 13.4410165,
         "lng": -16.5627509
       },
+      "intensity": 43,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15c4cb3ee1d-1796588747.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "Five children killed as landslide buries family home in Ecuador",
+      "description": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+      "mainLocation": {
+        "name": "QUITO, ECUADOR",
+        "lat": -0.2201641,
+        "lng": -78.5123274
+      },
       "intensity": 45,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_9938-1-1796489431.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340720256799-1796587622.jpg?resize=1920%2C1440"
     },
     {
       "id": 3,
-      "headline": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-      "description": "The incident marks the first reported threat against the country’s opposition since Machado’s return in October.",
+      "headline": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+      "description": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil’s democracy, despite Lula’s opposition.",
       "mainLocation": {
-        "name": "CARACAS, VENEZUELA",
-        "lat": 10.5060934,
-        "lng": -66.9146008
+        "name": "BRASÍLIA, BRAZIL",
+        "lat": -15.7939869,
+        "lng": -47.8828
       },
-      "intensity": 45,
+      "intensity": 55,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b142ed030-1796484816.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1920%2C1440"
     },
     {
       "id": 4,
-      "headline": "At Supreme Court, a small town's name transports a reporter back 4 decades",
-      "description": "A Supreme Court mention of Colfax, La., reminded an AP reporter of his work there 40 years ago.",
+      "headline": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
+      "description": "A U.S. F-16 was downed in the Middle East by friendly fire, forcing the pilot to eject.",
       "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
-        "lat": 38.8950982,
-        "lng": -77.0363849
+        "name": "TAMPA, UNITED STATES",
+        "lat": 27.9449854,
+        "lng": -82.4583107
       },
-      "intensity": 40,
+      "intensity": 52,
       "color": "#34c759",
-      "url": "https://apnews.com/article/racial-massacre-colfax-supreme-court-assault-weapons-91785dd3b8876177f2556473337557f6",
-      "imageUrl": "https://dims.apnews.com/dims4/default/40494e7/2147483647/strip/false/crop/5819x3273+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fda%2F86%2F75363b72d2a528019e1c2b8e4a26%2Fd3148cdcf53c45a59d528208e0ec2bc8"
+      "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+      "imageUrl": "https://dims.apnews.com/dims4/default/4b5f790/2147483647/strip/false/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2Fdf%2Fff21121281295177b23428d56dd8%2F06ccaf2246774aca972de3b427ddeffe"
     },
     {
       "id": 5,
-      "headline": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "description": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
+      "headline": "Houthi drone strikes iconic Riyadh tower",
+      "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
       "mainLocation": {
-        "name": "LONDON, UNITED KINGDOM",
-        "lat": 51.5074456,
-        "lng": -0.1277653
+        "name": "RIYADH, SAUDI ARABIA",
+        "lat": 24.638916,
+        "lng": 46.7160104
       },
-      "intensity": 55,
+      "intensity": 62,
       "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b141d40612c-1796480320.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?resize=1200%2C630&quality=80"
     }
   ]
 }

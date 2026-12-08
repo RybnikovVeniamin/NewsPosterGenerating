@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-07",
-  "displayDate": "DEC 7, 2026",
-  "bottomWord": "MISFIRE",
+  "date": "2026-12-08",
+  "displayDate": "DEC 8, 2026",
+  "bottomWord": "FRAGILITY",
   "stories": [
     {
       "id": 1,
-      "headline": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "description": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
+      "headline": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+      "description": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US’s Florida within days.",
       "mainLocation": {
-        "name": "BANJUL, GAMBIA",
-        "lat": 13.4410165,
-        "lng": -16.5627509
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
       },
-      "intensity": 43,
+      "intensity": 45,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b15c4cb3ee1d-1796588747.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b132339dc5e-1796416313.jpg?resize=1200%2C675"
     },
     {
       "id": 2,
-      "headline": "Five children killed as landslide buries family home in Ecuador",
-      "description": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+      "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
+      "description": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
       "mainLocation": {
-        "name": "QUITO, ECUADOR",
-        "lat": -0.2201641,
-        "lng": -78.5123274
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
       },
-      "intensity": 45,
+      "intensity": 52,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26340720256799-1796587622.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16f74d-1796667213.jpg?resize=1920%2C1440"
     },
     {
       "id": 3,
-      "headline": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "description": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil’s democracy, despite Lula’s opposition.",
+      "headline": "Mexico raises minimum wage by 10.5 percent for 2027",
+      "description": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
       "mainLocation": {
-        "name": "BRASÍLIA, BRAZIL",
-        "lat": -15.7939869,
-        "lng": -47.8828
+        "name": "MEXICO CITY, MEXICO",
+        "lat": 19.3207722,
+        "lng": -99.1514677
       },
-      "intensity": 55,
+      "intensity": 45,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15adefd855-1796582895.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T161328Z_1672927035_RC22BOAFV5FV_RTRMADP_3_MEXICO-POLITICS-CHINA-1796670384.jpg?resize=1920%2C1440"
     },
     {
-      "id": 4,
-      "headline": "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft",
-      "description": "A U.S. F-16 was downed in the Middle East by friendly fire, forcing the pilot to eject.",
+      "id": 7,
+      "headline": "Dozens reported killed in second day of clashes in Somalia",
+      "description": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
       "mainLocation": {
-        "name": "TAMPA, UNITED STATES",
-        "lat": 27.9449854,
-        "lng": -82.4583107
+        "name": "BAIDOA, SOMALIA",
+        "lat": 3.119951,
+        "lng": 43.644462
       },
       "intensity": 52,
-      "color": "#34c759",
-      "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
-      "imageUrl": "https://dims.apnews.com/dims4/default/4b5f790/2147483647/strip/false/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9c%2Fdf%2Fff21121281295177b23428d56dd8%2F06ccaf2246774aca972de3b427ddeffe"
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
     },
     {
-      "id": 5,
-      "headline": "Houthi drone strikes iconic Riyadh tower",
-      "description": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+      "id": 9,
+      "headline": "Gadi Eisenkot’s poisoned chalice",
+      "description": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
       "mainLocation": {
-        "name": "RIYADH, SAUDI ARABIA",
-        "lat": 24.638916,
-        "lng": 46.7160104
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
       },
-      "intensity": 62,
-      "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23005560694589-1796573537_328499-1796582875.jpg?resize=1200%2C630&quality=80"
+      "intensity": 68,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26300857503629-1796636118.jpg?resize=1920%2C1440"
     }
   ]
 }

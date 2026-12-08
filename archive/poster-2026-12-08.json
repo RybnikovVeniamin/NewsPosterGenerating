@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-08",
+  "displayDate": "DEC 8, 2026",
+  "bottomWord": "FRAGILITY",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+      "description": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US’s Florida within days.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b132339dc5e-1796416313.jpg?resize=1200%2C675"
+    },
+    {
+      "id": 2,
+      "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
+      "description": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 52,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16f74d-1796667213.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Mexico raises minimum wage by 10.5 percent for 2027",
+      "description": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
+      "mainLocation": {
+        "name": "MEXICO CITY, MEXICO",
+        "lat": 19.3207722,
+        "lng": -99.1514677
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T161328Z_1672927035_RC22BOAFV5FV_RTRMADP_3_MEXICO-POLITICS-CHINA-1796670384.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 7,
+      "headline": "Dozens reported killed in second day of clashes in Somalia",
+      "description": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
+      "mainLocation": {
+        "name": "BAIDOA, SOMALIA",
+        "lat": 3.119951,
+        "lng": 43.644462
+      },
+      "intensity": 52,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
+    },
+    {
+      "id": 9,
+      "headline": "Gadi Eisenkot’s poisoned chalice",
+      "description": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 68,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26300857503629-1796636118.jpg?resize=1920%2C1440"
+    }
+  ]
+}

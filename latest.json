@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-08",
-  "displayDate": "DEC 8, 2026",
-  "bottomWord": "FRAGILITY",
+  "date": "2026-12-09",
+  "displayDate": "DEC 9, 2026",
+  "bottomWord": "RECKONING",
   "stories": [
     {
-      "id": 1,
-      "headline": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
-      "description": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US’s Florida within days.",
-      "mainLocation": {
-        "name": "HAVANA, CUBA",
-        "lat": 23.135305,
-        "lng": -82.3589631
-      },
-      "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b132339dc5e-1796416313.jpg?resize=1200%2C675"
-    },
-    {
       "id": 2,
-      "headline": "Trump administration diverts $300m TikTok settlement to DC projects",
-      "description": "US legislators and watchdog groups say the move to earmark settlement funds for construction projects is illegal.",
+      "headline": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
+      "description": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
       "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
-        "lat": 38.8950982,
-        "lng": -77.0363849
-      },
-      "intensity": 52,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16f74d-1796667213.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 3,
-      "headline": "Mexico raises minimum wage by 10.5 percent for 2027",
-      "description": "The increase continues a push to lift living standards despite concerns from businesses over rising labour costs.",
-      "mainLocation": {
-        "name": "MEXICO CITY, MEXICO",
-        "lat": 19.3207722,
-        "lng": -99.1514677
+        "name": "NEW YORK CITY, UNITED STATES",
+        "lat": 40.7127281,
+        "lng": -74.0060152
       },
       "intensity": 45,
-      "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/7/mexico-raises-minimum-wage-by-10-5-percent-for-2027",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-19T161328Z_1672927035_RC22BOAFV5FV_RTRMADP_3_MEXICO-POLITICS-CHINA-1796670384.jpg?resize=1920%2C1440"
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341810424044-1796762597.jpg?resize=1920%2C1440"
     },
     {
       "id": 7,
-      "headline": "Dozens reported killed in second day of clashes in Somalia",
-      "description": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
+      "headline": "French government faces no-confidence vote over budget provision",
+      "description": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
       "mainLocation": {
-        "name": "BAIDOA, SOMALIA",
-        "lat": 3.119951,
-        "lng": 43.644462
+        "name": "PARIS, FRANCE",
+        "lat": 48.8534951,
+        "lng": 2.3483915
       },
-      "intensity": 52,
+      "intensity": 55,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b16d8ec-1796659436.jpg?resize=1200%2C675"
+      "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1859d118fa-1796757969.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 8,
+      "headline": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+      "description": "Canada’s Sikh community condemns Modi’s visit, calling Carney’s diplomatic approach a betrayal of fundamental rights.",
+      "mainLocation": {
+        "name": "OTTAWA, CANADA",
+        "lat": 45.4208777,
+        "lng": -75.6901106
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440"
     },
     {
       "id": 9,
-      "headline": "Gadi Eisenkot’s poisoned chalice",
-      "description": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
+      "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "description": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
       "mainLocation": {
-        "name": "JERUSALEM, ISRAEL",
-        "lat": 31.7788472,
-        "lng": 35.2257856
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
       },
-      "intensity": 68,
+      "intensity": 48,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26300857503629-1796636118.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185684-1796757124.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 11,
+      "headline": "Syrians celebrate two years since ouster of Assad dynasty",
+      "description": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "mainLocation": {
+        "name": "DAMASCUS, SYRIA",
+        "lat": 33.5130695,
+        "lng": 36.3095814
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1857734078-1796757363.jpg?resize=1920%2C1440"
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11",
+  "displayDate": "DEC 11, 2026",
+  "bottomWord": "MEDIATION",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Ukraine, US and Europe weigh peace talks with Russia",
+      "description": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face ‘significant challenges’.",
+      "mainLocation": {
+        "name": "KYIV, UKRAINE",
+        "lat": 50.4500336,
+        "lng": 30.5241361
+      },
+      "intensity": 72,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19f1141651-1796862228.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "description": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ee4802eb-1796861512.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+      "description": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
+      "mainLocation": {
+        "name": "CARACAS, VENEZUELA",
+        "lat": 10.5060934,
+        "lng": -66.9146008
+      },
+      "intensity": 55,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T180843Z_1431793930_RC2G4PAB4G1A_RTRMADP_3_VENEZUELA-PRISONERS-OPPOSITION-1796851095.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Who are the foreign military contractors operating in eastern DRC?",
+      "description": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+      "mainLocation": {
+        "name": "GOMA, DEMOCRATIC REPUBLIC OF THE CONGO",
+        "lat": -1.6665685,
+        "lng": 29.225652
+      },
+      "intensity": 48,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "Canada PM Mark Carney to skip Modi rally in Toronto",
+      "description": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada’s Sikh community object.",
+      "mainLocation": {
+        "name": "TORONTO, CANADA",
+        "lat": 43.6534817,
+        "lng": -79.3839347
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19d97a-1796856186.jpg?resize=1920%2C1440"
+    }
+  ]
+}

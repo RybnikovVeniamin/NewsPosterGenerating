@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-09",
-  "displayDate": "DEC 9, 2026",
-  "bottomWord": "RECKONING",
+  "date": "2026-12-11",
+  "displayDate": "DEC 11, 2026",
+  "bottomWord": "MEDIATION",
   "stories": [
     {
-      "id": 2,
-      "headline": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-      "description": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
+      "id": 1,
+      "headline": "Ukraine, US and Europe weigh peace talks with Russia",
+      "description": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face ‘significant challenges’.",
       "mainLocation": {
-        "name": "NEW YORK CITY, UNITED STATES",
-        "lat": 40.7127281,
-        "lng": -74.0060152
+        "name": "KYIV, UKRAINE",
+        "lat": 50.4500336,
+        "lng": 30.5241361
       },
-      "intensity": 45,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341810424044-1796762597.jpg?resize=1920%2C1440"
+      "intensity": 72,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19f1141651-1796862228.jpg?resize=1920%2C1440"
     },
     {
-      "id": 7,
-      "headline": "French government faces no-confidence vote over budget provision",
-      "description": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
+      "id": 2,
+      "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "description": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
       "mainLocation": {
-        "name": "PARIS, FRANCE",
-        "lat": 48.8534951,
-        "lng": 2.3483915
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ee4802eb-1796861512.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+      "description": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
+      "mainLocation": {
+        "name": "CARACAS, VENEZUELA",
+        "lat": 10.5060934,
+        "lng": -66.9146008
       },
       "intensity": 55,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1859d118fa-1796757969.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 8,
-      "headline": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-      "description": "Canada’s Sikh community condemns Modi’s visit, calling Carney’s diplomatic approach a betrayal of fundamental rights.",
-      "mainLocation": {
-        "name": "OTTAWA, CANADA",
-        "lat": 45.4208777,
-        "lng": -75.6901106
-      },
-      "intensity": 45,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T180843Z_1431793930_RC2G4PAB4G1A_RTRMADP_3_VENEZUELA-PRISONERS-OPPOSITION-1796851095.jpg?resize=1920%2C1440"
     },
     {
-      "id": 9,
-      "headline": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "description": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+      "id": 4,
+      "headline": "Who are the foreign military contractors operating in eastern DRC?",
+      "description": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
       "mainLocation": {
-        "name": "BEIRUT, LEBANON",
-        "lat": 33.8892265,
-        "lng": 35.5025585
+        "name": "GOMA, DEMOCRATIC REPUBLIC OF THE CONGO",
+        "lat": -1.6665685,
+        "lng": 29.225652
       },
       "intensity": 48,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185684-1796757124.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=1920%2C1440"
     },
     {
-      "id": 11,
-      "headline": "Syrians celebrate two years since ouster of Assad dynasty",
-      "description": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "id": 6,
+      "headline": "Canada PM Mark Carney to skip Modi rally in Toronto",
+      "description": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada’s Sikh community object.",
       "mainLocation": {
-        "name": "DAMASCUS, SYRIA",
-        "lat": 33.5130695,
-        "lng": 36.3095814
+        "name": "TORONTO, CANADA",
+        "lat": 43.6534817,
+        "lng": -79.3839347
       },
-      "intensity": 55,
+      "intensity": 45,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1857734078-1796757363.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19d97a-1796856186.jpg?resize=1920%2C1440"
     }
   ]
 }

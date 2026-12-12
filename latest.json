@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-11",
-  "displayDate": "DEC 11, 2026",
-  "bottomWord": "MEDIATION",
+  "date": "2026-12-12",
+  "displayDate": "DEC 12, 2026",
+  "bottomWord": "SCARCITY",
   "stories": [
     {
-      "id": 1,
-      "headline": "Ukraine, US and Europe weigh peace talks with Russia",
-      "description": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face ‘significant challenges’.",
-      "mainLocation": {
-        "name": "KYIV, UKRAINE",
-        "lat": 50.4500336,
-        "lng": 30.5241361
-      },
-      "intensity": 72,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19f1141651-1796862228.jpg?resize=1920%2C1440"
-    },
-    {
       "id": 2,
-      "headline": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-      "description": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+      "headline": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+      "description": "Jensen Huang’s third appearance before US Congress receives cool reaction from lawmakers.",
       "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
+        "name": "WASHINGTON, D.C., UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
       "intensity": 62,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b19ee4802eb-1796861512.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?resize=1200%2C630&quality=80"
     },
     {
       "id": 3,
-      "headline": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
-      "description": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
+      "headline": "Worst A&Es for corridor care revealed",
+      "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
       "mainLocation": {
-        "name": "CARACAS, VENEZUELA",
-        "lat": 10.5060934,
-        "lng": -66.9146008
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
       },
-      "intensity": 55,
+      "intensity": 42,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T180843Z_1431793930_RC2G4PAB4G1A_RTRMADP_3_VENEZUELA-PRISONERS-OPPOSITION-1796851095.jpg?resize=1920%2C1440"
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c57/live/d23603b0-f3ed-11f1-8b6e-afff613566be.png"
     },
     {
       "id": 4,
-      "headline": "Who are the foreign military contractors operating in eastern DRC?",
-      "description": "UN experts have documented the involvement of foreign contractors in military operations alongside Congolese forces.",
+      "headline": "Gadi Eisenkot becomes Israel’s prime minister, in photos",
+      "description": "Gadi Eisenkot became Israel's prime minister after parliament narrowly approved his government.",
       "mainLocation": {
-        "name": "GOMA, DEMOCRATIC REPUBLIC OF THE CONGO",
-        "lat": -1.6665685,
-        "lng": 29.225652
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
       },
-      "intensity": 48,
+      "intensity": 75,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2025/06/getty_685be0d24a-1750851794.jpg?resize=1920%2C1440"
+      "url": "https://apnews.com/photo-gallery/gadi-eisenkot-becomes-israel-s-prime-minister-photos-1972a60300de49aa96045a512724610b",
+      "imageUrl": "https://dims.apnews.com/dims4/default/cdc9feb/2147483647/strip/false/crop/3563x2375+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F86%2F9e%2F5e319d47a2f4fd68c4376f7fdc24%2F2fe136ae0a8f4187bcaf373121b186ac"
     },
     {
-      "id": 6,
-      "headline": "Canada PM Mark Carney to skip Modi rally in Toronto",
-      "description": "The visit by Modi marks a thaw in relations ahead of a new trade agreement as many in Canada’s Sikh community object.",
+      "id": 7,
+      "headline": "Kenya’s femicide crisis: When home is no longer safe",
+      "description": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
       "mainLocation": {
-        "name": "TORONTO, CANADA",
-        "lat": 43.6534817,
-        "lng": -79.3839347
+        "name": "NAIROBI, KENYA",
+        "lat": -1.2890006,
+        "lng": 36.8172812
       },
       "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19d97a-1796856186.jpg?resize=1920%2C1440"
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/269a6aa2-2d16-4fe9-a0a6-f441f40863a8-1796813653.jpeg?resize=1920%2C1440"
+    },
+    {
+      "id": 9,
+      "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "description": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+      "mainLocation": {
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
+      },
+      "intensity": 80,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/14511418-1796940593.jpg?resize=1920%2C1440"
     }
   ]
 }

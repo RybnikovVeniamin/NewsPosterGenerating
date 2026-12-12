@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "displayDate": "DEC 12, 2026",
+  "bottomWord": "SCARCITY",
+  "stories": [
+    {
+      "id": 2,
+      "headline": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+      "description": "Jensen Huang’s third appearance before US Congress receives cool reaction from lawmakers.",
+      "mainLocation": {
+        "name": "WASHINGTON, D.C., UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "id": 3,
+      "headline": "Worst A&Es for corridor care revealed",
+      "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 42,
+      "color": "#ffb800",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7c57/live/d23603b0-f3ed-11f1-8b6e-afff613566be.png"
+    },
+    {
+      "id": 4,
+      "headline": "Gadi Eisenkot becomes Israel’s prime minister, in photos",
+      "description": "Gadi Eisenkot became Israel's prime minister after parliament narrowly approved his government.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 75,
+      "color": "#34c759",
+      "url": "https://apnews.com/photo-gallery/gadi-eisenkot-becomes-israel-s-prime-minister-photos-1972a60300de49aa96045a512724610b",
+      "imageUrl": "https://dims.apnews.com/dims4/default/cdc9feb/2147483647/strip/false/crop/3563x2375+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F86%2F9e%2F5e319d47a2f4fd68c4376f7fdc24%2F2fe136ae0a8f4187bcaf373121b186ac"
+    },
+    {
+      "id": 7,
+      "headline": "Kenya’s femicide crisis: When home is no longer safe",
+      "description": "Despite legal reforms, rights activists say gaps in protection and justice leave women at risk.",
+      "mainLocation": {
+        "name": "NAIROBI, KENYA",
+        "lat": -1.2890006,
+        "lng": 36.8172812
+      },
+      "intensity": 45,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/269a6aa2-2d16-4fe9-a0a6-f441f40863a8-1796813653.jpeg?resize=1920%2C1440"
+    },
+    {
+      "id": 9,
+      "headline": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+      "description": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
+      "mainLocation": {
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
+      },
+      "intensity": 80,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/14511418-1796940593.jpg?resize=1920%2C1440"
+    }
+  ]
+}

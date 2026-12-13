@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "displayDate": "DEC 13, 2026",
+  "bottomWord": "FRACTURE",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Somali military helicopter crash kills 13",
+      "description": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
+      "mainLocation": {
+        "name": "MOGADISHU, SOMALIA",
+        "lat": 2.0349312,
+        "lng": 45.3419183
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8349-1797030729.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "description": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
+      "mainLocation": {
+        "name": "RIYADH, SAUDI ARABIA",
+        "lat": 24.638916,
+        "lng": 46.7160104
+      },
+      "intensity": 85,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "description": "As the Indian leader’s supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+      "mainLocation": {
+        "name": "OTTAWA, CANADA",
+        "lat": 45.4208777,
+        "lng": -75.6901106
+      },
+      "intensity": 45,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Trump order targets AI-driven cyber threats with new security measures",
+      "description": "Trump orders a federal cybersecurity review and ties some state grants to security protocols.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 55,
+      "color": "#5ac8fa",
+      "url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
+      "imageUrl": "https://dims.apnews.com/dims4/default/8b86fdd/2147483647/strip/false/crop/5343x3562+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3d%2F63%2Fd42618bfebe2a5f563a4c5c86c7b%2Fb18ef75bb9bb43609a85b7cf6616eec3"
+    },
+    {
+      "id": 6,
+      "headline": "Coventry MP Zarah Sultana quits Your Party she founded with Jeremy Corbyn",
+      "description": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 42,
+      "color": "#ff2d55",
+      "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bade/live/e5164670-4df3-11f1-8191-8bac3ae59130.jpg"
+    }
+  ]
+}

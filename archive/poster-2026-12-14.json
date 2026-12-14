@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "displayDate": "DEC 14, 2026",
+  "bottomWord": "PROTEST",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Israelis hold rival rallies for and against Eisenkot’s new government",
+      "description": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot’s second full day as Israel’s new prime minister.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 52,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "description": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "mainLocation": {
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
+      },
+      "intensity": 88,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Tens of thousands rally against far-right AfD across Germany",
+      "description": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
+      "mainLocation": {
+        "name": "BERLIN, GERMANY",
+        "lat": 52.5173885,
+        "lng": 13.3951309
+      },
+      "intensity": 68,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1dc111be30-1797112081.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "description": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "mainLocation": {
+        "name": "MILWAUKEE, UNITED STATES",
+        "lat": 43.0386475,
+        "lng": -87.9090751
+      },
+      "intensity": 40,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "description": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+      "mainLocation": {
+        "name": "ROME, ITALY",
+        "lat": 41.8933203,
+        "lng": 12.4829321
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440"
+    }
+  ]
+}

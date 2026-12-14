@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-13",
-  "displayDate": "DEC 13, 2026",
-  "bottomWord": "FRACTURE",
+  "date": "2026-12-14",
+  "displayDate": "DEC 14, 2026",
+  "bottomWord": "PROTEST",
   "stories": [
     {
       "id": 1,
-      "headline": "Somali military helicopter crash kills 13",
-      "description": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
+      "headline": "Israelis hold rival rallies for and against Eisenkot’s new government",
+      "description": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot’s second full day as Israel’s new prime minister.",
       "mainLocation": {
-        "name": "MOGADISHU, SOMALIA",
-        "lat": 2.0349312,
-        "lng": 45.3419183
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
       },
-      "intensity": 45,
+      "intensity": 52,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8349-1797030729.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1920%2C1440"
     },
     {
       "id": 2,
-      "headline": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "description": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
+      "headline": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "description": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
       "mainLocation": {
-        "name": "RIYADH, SAUDI ARABIA",
-        "lat": 24.638916,
-        "lng": 46.7160104
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
       },
-      "intensity": 85,
+      "intensity": 88,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440"
     },
     {
       "id": 4,
-      "headline": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-      "description": "As the Indian leader’s supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+      "headline": "Tens of thousands rally against far-right AfD across Germany",
+      "description": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
       "mainLocation": {
-        "name": "OTTAWA, CANADA",
-        "lat": 45.4208777,
-        "lng": -75.6901106
+        "name": "BERLIN, GERMANY",
+        "lat": 52.5173885,
+        "lng": 13.3951309
       },
-      "intensity": 45,
+      "intensity": 68,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1dc111be30-1797112081.jpg?resize=1920%2C1440"
     },
     {
       "id": 5,
-      "headline": "Trump order targets AI-driven cyber threats with new security measures",
-      "description": "Trump orders a federal cybersecurity review and ties some state grants to security protocols.",
+      "headline": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "description": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
       "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
-        "lat": 38.8950982,
-        "lng": -77.0363849
+        "name": "MILWAUKEE, UNITED STATES",
+        "lat": 43.0386475,
+        "lng": -87.9090751
       },
-      "intensity": 55,
+      "intensity": 40,
       "color": "#5ac8fa",
-      "url": "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6",
-      "imageUrl": "https://dims.apnews.com/dims4/default/8b86fdd/2147483647/strip/false/crop/5343x3562+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3d%2F63%2Fd42618bfebe2a5f563a4c5c86c7b%2Fb18ef75bb9bb43609a85b7cf6616eec3"
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440"
     },
     {
       "id": 6,
-      "headline": "Coventry MP Zarah Sultana quits Your Party she founded with Jeremy Corbyn",
-      "description": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+      "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
+      "description": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
       "mainLocation": {
-        "name": "LONDON, UNITED KINGDOM",
-        "lat": 51.5074456,
-        "lng": -0.1277653
+        "name": "ROME, ITALY",
+        "lat": 41.8933203,
+        "lng": 12.4829321
       },
-      "intensity": 42,
+      "intensity": 55,
       "color": "#ff2d55",
-      "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bade/live/e5164670-4df3-11f1-8191-8bac3ae59130.jpg"
+      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440"
     }
   ]
 }

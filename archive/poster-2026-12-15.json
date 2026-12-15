@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-15",
+  "displayDate": "DEC 15, 2026",
+  "bottomWord": "BELLIGERENCE",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Iran claims drone attack on Kuwaiti airbase",
+      "description": "Iran’s IRGC says Kuwait’s Ali ⁠Al Salem airbase is used to guide US drones.",
+      "mainLocation": {
+        "name": "ALI AL SALEM, KUWAIT",
+        "lat": 28.9498148,
+        "lng": 48.1107906
+      },
+      "intensity": 80,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630"
+    },
+    {
+      "id": 2,
+      "headline": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+      "description": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
+      "mainLocation": {
+        "name": "MIAMI, UNITED STATES",
+        "lat": 25.7741566,
+        "lng": -80.1935973
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2CT8VR__v6__HighRes__UsVicePresidentJdVanceAttendsABusinessRoundtabl-1797226325.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Yemen's Houthi attacks prompt Saudi crown prince to miss G20 summit",
+      "description": "Saudi Crown Prince Mohammed bin Salman skips the Miami G20 summit amid escalating Houthi attacks.",
+      "mainLocation": {
+        "name": "RIYADH, SAUDI ARABIA",
+        "lat": 24.638916,
+        "lng": 46.7160104
+      },
+      "intensity": 70,
+      "color": "#5ac8fa",
+      "url": "https://apnews.com/article/yemen-saudi-iran-houthis-economy-attacks-be2cb778c44a74cd82f2d111e61c953c",
+      "imageUrl": "https://dims.apnews.com/dims4/default/71ae7f7/2147483647/strip/false/crop/8256x5504+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4b%2F71%2Fba60d804f32ae7884f95ac272664%2F9260fde22d0e40ee927556950017e8f5"
+    },
+    {
+      "id": 7,
+      "headline": "Vietnamese authorities OK plans for a $920 million Trump Tower in Hanoi",
+      "description": "Vietnam approved plans for a $920 million Trump Tower in Hanoi after an unusually swift review.",
+      "mainLocation": {
+        "name": "HANOI, VIETNAM",
+        "lat": 21.0283334,
+        "lng": 105.854041
+      },
+      "intensity": 48,
+      "color": "#ff6b35",
+      "url": "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12",
+      "imageUrl": "https://dims.apnews.com/dims4/default/cacdb79/2147483647/strip/false/crop/4240x2832+0+0/resize/1200x802!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F94%2F22%2F2c65e1466d0d16c3a410d918d9dd%2Fca8f70c117464454b099f5c41865a55f"
+    },
+    {
+      "id": 9,
+      "headline": "Earthquake in northwest China kills at least 39",
+      "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
+      "mainLocation": {
+        "name": "LANZHOU, CHINA",
+        "lat": 36.285862,
+        "lng": 103.632326
+      },
+      "intensity": 55,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2011/05/201151331425536734_20.jpeg?resize=1200%2C675"
+    }
+  ]
+}

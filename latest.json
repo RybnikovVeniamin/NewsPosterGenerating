@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-14",
-  "displayDate": "DEC 14, 2026",
-  "bottomWord": "PROTEST",
+  "date": "2026-12-15",
+  "displayDate": "DEC 15, 2026",
+  "bottomWord": "BELLIGERENCE",
   "stories": [
     {
       "id": 1,
-      "headline": "Israelis hold rival rallies for and against Eisenkot’s new government",
-      "description": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot’s second full day as Israel’s new prime minister.",
+      "headline": "Iran claims drone attack on Kuwaiti airbase",
+      "description": "Iran’s IRGC says Kuwait’s Ali ⁠Al Salem airbase is used to guide US drones.",
       "mainLocation": {
-        "name": "JERUSALEM, ISRAEL",
-        "lat": 31.7788472,
-        "lng": 35.2257856
+        "name": "ALI AL SALEM, KUWAIT",
+        "lat": 28.9498148,
+        "lng": 48.1107906
       },
-      "intensity": 52,
+      "intensity": 80,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630"
     },
     {
       "id": 2,
-      "headline": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-      "description": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "headline": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+      "description": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
       "mainLocation": {
-        "name": "TEHRAN, IRAN",
-        "lat": 35.6892523,
-        "lng": 51.3896004
+        "name": "MIAMI, UNITED STATES",
+        "lat": 25.7741566,
+        "lng": -80.1935973
       },
-      "intensity": 88,
+      "intensity": 62,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T164728Z_294923593_RC2ORNAJ8CJC_RTRMADP_3_IRAN-CRISIS-KHAMENEI-1797119561.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 4,
-      "headline": "Tens of thousands rally against far-right AfD across Germany",
-      "description": "Mass protests held after a far-right politician was elected state premier for the first time since the Nazi era.",
-      "mainLocation": {
-        "name": "BERLIN, GERMANY",
-        "lat": 52.5173885,
-        "lng": 13.3951309
-      },
-      "intensity": 68,
-      "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1dc111be30-1797112081.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2CT8VR__v6__HighRes__UsVicePresidentJdVanceAttendsABusinessRoundtabl-1797226325.jpg?resize=1920%2C1440"
     },
     {
       "id": 5,
-      "headline": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-      "description": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
+      "headline": "Yemen's Houthi attacks prompt Saudi crown prince to miss G20 summit",
+      "description": "Saudi Crown Prince Mohammed bin Salman skips the Miami G20 summit amid escalating Houthi attacks.",
       "mainLocation": {
-        "name": "MILWAUKEE, UNITED STATES",
-        "lat": 43.0386475,
-        "lng": -87.9090751
+        "name": "RIYADH, SAUDI ARABIA",
+        "lat": 24.638916,
+        "lng": 46.7160104
       },
-      "intensity": 40,
+      "intensity": 70,
       "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26346730448590-1797108804.jpg?resize=1920%2C1440"
+      "url": "https://apnews.com/article/yemen-saudi-iran-houthis-economy-attacks-be2cb778c44a74cd82f2d111e61c953c",
+      "imageUrl": "https://dims.apnews.com/dims4/default/71ae7f7/2147483647/strip/false/crop/8256x5504+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4b%2F71%2Fba60d804f32ae7884f95ac272664%2F9260fde22d0e40ee927556950017e8f5"
     },
     {
-      "id": 6,
-      "headline": "Italian police fire water cannon as clashes erupt at Rome protest",
-      "description": "Thousands demand higher wages, affordable housing and the resignation of Prime Minister Giorgia Meloni’s government.",
+      "id": 7,
+      "headline": "Vietnamese authorities OK plans for a $920 million Trump Tower in Hanoi",
+      "description": "Vietnam approved plans for a $920 million Trump Tower in Hanoi after an unusually swift review.",
       "mainLocation": {
-        "name": "ROME, ITALY",
-        "lat": 41.8933203,
-        "lng": 12.4829321
+        "name": "HANOI, VIETNAM",
+        "lat": 21.0283334,
+        "lng": 105.854041
+      },
+      "intensity": 48,
+      "color": "#ff6b35",
+      "url": "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12",
+      "imageUrl": "https://dims.apnews.com/dims4/default/cacdb79/2147483647/strip/false/crop/4240x2832+0+0/resize/1200x802!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F94%2F22%2F2c65e1466d0d16c3a410d918d9dd%2Fca8f70c117464454b099f5c41865a55f"
+    },
+    {
+      "id": 9,
+      "headline": "Earthquake in northwest China kills at least 39",
+      "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
+      "mainLocation": {
+        "name": "LANZHOU, CHINA",
+        "lat": 36.285862,
+        "lng": 103.632326
       },
       "intensity": 55,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T161540Z_2070699948_RC2E6PA86BRF_RTRMADP_3_ITALY-PROTEST-1797107092.jpg?resize=1920%2C1440"
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2011/05/201151331425536734_20.jpeg?resize=1200%2C675"
     }
   ]
 }

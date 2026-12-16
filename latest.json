@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-15",
-  "displayDate": "DEC 15, 2026",
-  "bottomWord": "BELLIGERENCE",
+  "date": "2026-12-16",
+  "displayDate": "DEC 16, 2026",
+  "bottomWord": "DEFIANCE",
   "stories": [
     {
-      "id": 1,
-      "headline": "Iran claims drone attack on Kuwaiti airbase",
-      "description": "Iran’s IRGC says Kuwait’s Ali ⁠Al Salem airbase is used to guide US drones.",
+      "id": 3,
+      "headline": "Congress clears Melania Trump's foster care bill",
+      "description": "Senate passes Melania Trump-backed bill helping foster youth, sending it to President Trump to sign.",
       "mainLocation": {
-        "name": "ALI AL SALEM, KUWAIT",
-        "lat": 28.9498148,
-        "lng": 48.1107906
+        "name": "WASHINGTON, D.C., UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
       },
-      "intensity": 80,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630"
+      "intensity": 42,
+      "color": "#ffb800",
+      "url": "https://apnews.com/article/melania-trump-foster-care-legislation-congress-fd4090d7a184c32daa77f78d33eac113",
+      "imageUrl": "https://dims.apnews.com/dims4/default/474ca73/2147483647/strip/false/crop/6557x4372+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F48%2F67%2Fbe64642fee9ea43e2c694e302e10%2F8592e4adfd554dbb809cacd2e9944d21"
     },
     {
-      "id": 2,
-      "headline": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-      "description": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
+      "id": 4,
+      "headline": "Going days without food: Inside South Sudan’s hunger crisis",
+      "description": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
       "mainLocation": {
-        "name": "MIAMI, UNITED STATES",
-        "lat": 25.7741566,
-        "lng": -80.1935973
-      },
-      "intensity": 62,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2CT8VR__v6__HighRes__UsVicePresidentJdVanceAttendsABusinessRoundtabl-1797226325.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 5,
-      "headline": "Yemen's Houthi attacks prompt Saudi crown prince to miss G20 summit",
-      "description": "Saudi Crown Prince Mohammed bin Salman skips the Miami G20 summit amid escalating Houthi attacks.",
-      "mainLocation": {
-        "name": "RIYADH, SAUDI ARABIA",
-        "lat": 24.638916,
-        "lng": 46.7160104
-      },
-      "intensity": 70,
-      "color": "#5ac8fa",
-      "url": "https://apnews.com/article/yemen-saudi-iran-houthis-economy-attacks-be2cb778c44a74cd82f2d111e61c953c",
-      "imageUrl": "https://dims.apnews.com/dims4/default/71ae7f7/2147483647/strip/false/crop/8256x5504+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F4b%2F71%2Fba60d804f32ae7884f95ac272664%2F9260fde22d0e40ee927556950017e8f5"
-    },
-    {
-      "id": 7,
-      "headline": "Vietnamese authorities OK plans for a $920 million Trump Tower in Hanoi",
-      "description": "Vietnam approved plans for a $920 million Trump Tower in Hanoi after an unusually swift review.",
-      "mainLocation": {
-        "name": "HANOI, VIETNAM",
-        "lat": 21.0283334,
-        "lng": 105.854041
-      },
-      "intensity": 48,
-      "color": "#ff6b35",
-      "url": "https://apnews.com/article/trump-hanoi-vietnam-tower-1111155cdc3fc03ac0f65692c1612b12",
-      "imageUrl": "https://dims.apnews.com/dims4/default/cacdb79/2147483647/strip/false/crop/4240x2832+0+0/resize/1200x802!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F94%2F22%2F2c65e1466d0d16c3a410d918d9dd%2Fca8f70c117464454b099f5c41865a55f"
-    },
-    {
-      "id": 9,
-      "headline": "Earthquake in northwest China kills at least 39",
-      "description": "State media say the quake struck Gansu province at 5:13am local time, collapsing several homes and buildings.",
-      "mainLocation": {
-        "name": "LANZHOU, CHINA",
-        "lat": 36.285862,
-        "lng": 103.632326
+        "name": "JUBA, SOUTH SUDAN",
+        "lat": 4.8459246,
+        "lng": 31.5959173
       },
       "intensity": 55,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2011/05/201151331425536734_20.jpeg?resize=1200%2C675"
+      "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_8758-1797255632.jpeg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "description": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+      "mainLocation": {
+        "name": "BAALBEK, LEBANON",
+        "lat": 34.009653,
+        "lng": 36.2117096
+      },
+      "intensity": 62,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2G99VV__v1__HighRes__IsraelPalestinianConflictPolitics-1797295351.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+      "description": "President Faye decrees Senegal’s 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+      "mainLocation": {
+        "name": "DAKAR, SENEGAL",
+        "lat": 14.693425,
+        "lng": -17.447938
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b207e8a-1797291658.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 7,
+      "headline": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+      "description": "State media says Pyongyang plans nuclear build-up revisions after Kim’s base visit amid US-South Korea talks.",
+      "mainLocation": {
+        "name": "PYONGYANG, NORTH KOREA",
+        "lat": 39.0196585,
+        "lng": 125.7526222
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T221617Z_718244699_RC2BVOA41BZ4_RTRMADP_3_NORTHKOREA-NUCLEAR-1797288397.jpg?resize=1920%2C1440"
     }
   ]
 }

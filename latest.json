@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-16",
-  "displayDate": "DEC 16, 2026",
-  "bottomWord": "THRESHOLD",
+  "date": "2026-12-17",
+  "displayDate": "DEC 17, 2026",
+  "bottomWord": "RECALIBRATION",
   "stories": [
     {
       "id": 1,
-      "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "description": "Anthropic co-founder Jack Clark says the long-predicted AI \"singularity\" is now under way.",
-      "mainLocation": {
-        "name": "SAN FRANCISCO, UNITED STATES",
-        "lat": 37.7879363,
-        "lng": -122.4075201
-      },
-      "intensity": 62,
-      "color": "#ff2d55",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "id": 5,
-      "headline": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
-      "description": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
-      "mainLocation": {
-        "name": "PORT-AU-PRINCE, HAITI",
-        "lat": 18.547327,
-        "lng": -72.3395928
-      },
-      "intensity": 52,
-      "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2157e9-1797347305.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 6,
-      "headline": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-      "description": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+      "headline": "Slough man who plotted terror attacks jailed for 20 years",
+      "description": "Ilyas Akhtar, 22, who planned several terror attacks, is sentenced at the Old Bailey.",
       "mainLocation": {
         "name": "LONDON, UNITED KINGDOM",
         "lat": 51.5074456,
         "lng": -0.1277653
       },
-      "intensity": 55,
+      "intensity": 42,
       "color": "#ff2d55",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png"
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png"
     },
     {
-      "id": 8,
-      "headline": "Russia and Ukraine conduct largest prisoner swap of war",
-      "description": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+      "id": 3,
+      "headline": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "description": "This is a breaking news story.",
       "mainLocation": {
-        "name": "ABU DHABI, UNITED ARAB EMIRATES",
-        "lat": 24.4538352,
-        "lng": 54.3774014
+        "name": "QUNEITRA, SYRIA",
+        "lat": 33.1622362,
+        "lng": 35.9002857
       },
-      "intensity": 68,
+      "intensity": 55,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C630"
     },
     {
-      "id": 9,
-      "headline": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
-      "description": "Israel’s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+      "id": 4,
+      "headline": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "description": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
       "mainLocation": {
-        "name": "JERUSALEM, ISRAEL",
-        "lat": 31.7788472,
-        "lng": 35.2257856
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
       },
-      "intensity": 62,
+      "intensity": 42,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Why has Australia sold half of its gold reserves?",
+      "description": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+      "mainLocation": {
+        "name": "SYDNEY, AUSTRALIA",
+        "lat": -33.8698439,
+        "lng": 151.2082848
+      },
+      "intensity": 50,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2290dd-1797427421_de1599-1797429068.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "id": 6,
+      "headline": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+      "description": "Analysts say spending public funds in Trump’s private venues ‘creates undue influence opportunities’.",
+      "mainLocation": {
+        "name": "MIAMI, UNITED STATES",
+        "lat": 25.7741566,
+        "lng": -80.1935973
+      },
+      "intensity": 48,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2284e67bed7-1797424358.jpg?resize=1920%2C1440"
     }
   ]
 }

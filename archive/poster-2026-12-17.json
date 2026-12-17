@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-17",
+  "displayDate": "DEC 17, 2026",
+  "bottomWord": "RECALIBRATION",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Slough man who plotted terror attacks jailed for 20 years",
+      "description": "Ilyas Akhtar, 22, who planned several terror attacks, is sentenced at the Old Bailey.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 42,
+      "color": "#ff2d55",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png"
+    },
+    {
+      "id": 3,
+      "headline": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+      "description": "This is a breaking news story.",
+      "mainLocation": {
+        "name": "QUNEITRA, SYRIA",
+        "lat": 33.1622362,
+        "lng": 35.9002857
+      },
+      "intensity": 55,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C630"
+    },
+    {
+      "id": 4,
+      "headline": "Cuba announces pardons for 709 prisoners ahead of Christmas",
+      "description": "Cuba announces pardons for 709 prisoners, citing health, behaviour and offence types ahead of Christmas celebrations.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 42,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Why has Australia sold half of its gold reserves?",
+      "description": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+      "mainLocation": {
+        "name": "SYDNEY, AUSTRALIA",
+        "lat": -33.8698439,
+        "lng": 151.2082848
+      },
+      "intensity": 50,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2290dd-1797427421_de1599-1797429068.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "id": 6,
+      "headline": "Some G20 leaders chose not to stay at Trump’s resort: Why that matters",
+      "description": "Analysts say spending public funds in Trump’s private venues ‘creates undue influence opportunities’.",
+      "mainLocation": {
+        "name": "MIAMI, UNITED STATES",
+        "lat": 25.7741566,
+        "lng": -80.1935973
+      },
+      "intensity": 48,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2284e67bed7-1797424358.jpg?resize=1920%2C1440"
+    }
+  ]
+}

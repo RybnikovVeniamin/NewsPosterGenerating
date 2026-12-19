@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-19",
+  "displayDate": "DEC 19, 2026",
+  "bottomWord": "SIEGE",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Why Iran is demanding compensation from five Arab countries over Iran war",
+      "description": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+      "mainLocation": {
+        "name": "TEHRAN, IRAN",
+        "lat": 35.6892523,
+        "lng": 51.3896004
+      },
+      "intensity": 72,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25205f-1797595231.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "description": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
+      "mainLocation": {
+        "name": "KERCH, UKRAINE",
+        "lat": 45.3563405,
+        "lng": 36.467061
+      },
+      "intensity": 75,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2510a575d8-1797591205.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "description": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
+      "mainLocation": {
+        "name": "GAZA CITY, PALESTINE",
+        "lat": 31.5220547,
+        "lng": 34.451318
+      },
+      "intensity": 55,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b251456e5961-1797592150.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
+      "description": "Trump's defeat on the Epstein files reveals his weakening hold over Republican lawmakers.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 58,
+      "color": "#ff2d55",
+      "url": "https://apnews.com/newsletter/morning-wire/december-18-2026",
+      "imageUrl": "https://dims.apnews.com/dims4/default/b455581/2147483647/strip/false/crop/2015x1343+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F88%2Fd4%2Fcca92c65f756e0deebdd6e3d82e7%2F39e5d60e7ef64f8f8a349f9fb9ad2e6f"
+    },
+    {
+      "id": 8,
+      "headline": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+      "description": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
+      "mainLocation": {
+        "name": "JURF AL-SAKHAR, IRAQ",
+        "lat": 32.8681523,
+        "lng": 44.2159436
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b24f6ea0cc3d-1797584618.jpg?resize=1920%2C1440"
+    }
+  ]
+}

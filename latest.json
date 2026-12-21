@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-20",
-  "displayDate": "DEC 20, 2026",
-  "bottomWord": "CONTROL",
+  "date": "2026-12-21",
+  "displayDate": "DEC 21, 2026",
+  "bottomWord": "BRINKMANSHIP",
   "stories": [
     {
       "id": 1,
-      "headline": "Vance is taking center stage at the Turning Point conference",
-      "description": "VP JD Vance headlines Turning Point USA's Phoenix convention, previewing a possible 2028 message.",
+      "headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
       "mainLocation": {
-        "name": "PHOENIX, UNITED STATES",
-        "lat": 33.4484367,
-        "lng": -112.074141
+        "name": "WASHINGTON, D.C., UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
       },
-      "intensity": 45,
+      "intensity": 60,
       "color": "#ff2d55",
-      "url": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a",
-      "imageUrl": "https://dims.apnews.com/dims4/default/6c29f7e/2147483647/strip/false/crop/5500x3667+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9a%2Fd3%2Fb0b19a094bb6a4028cda6b5f5725%2Fd8650a024d7b4701954aa36baae776d3"
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=1920%2C1440"
     },
     {
       "id": 2,
-      "headline": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "description": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
       "mainLocation": {
-        "name": "GAZA, PALESTINE",
-        "lat": 31.4662109,
-        "lng": 34.3995428
+        "name": "ODESA, UKRAINE",
+        "lat": 46.4843023,
+        "lng": 30.7322878
       },
-      "intensity": 55,
+      "intensity": 66,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b264c2f-1797671983.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 3,
-      "headline": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "description": "The IRGC says tankers swapping cargo at sea will be watched ‘with greater sensitivity and seriousness’.",
-      "mainLocation": {
-        "name": "TEHRAN, IRAN",
-        "lat": 35.6892523,
-        "lng": 51.3896004
-      },
-      "intensity": 62,
-      "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
     },
     {
       "id": 4,
-      "headline": "France deploys police nationwide ahead of cost-of-living protests",
-      "description": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
+      "headline": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
       "mainLocation": {
-        "name": "PARIS, FRANCE",
-        "lat": 48.8534951,
-        "lng": 2.3483915
+        "name": "DEIR EL-BALAH, PALESTINE",
+        "lat": 31.4559381,
+        "lng": 34.4002727
       },
-      "intensity": 58,
+      "intensity": 55,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2674d30a74-1797682387.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440"
     },
     {
-      "id": 6,
-      "headline": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-      "description": "Ukrainian drone attacks overnight injured several people in Russia’s Rostov region and damaged power lines.",
+      "id": 7,
+      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "description": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
       "mainLocation": {
-        "name": "ZAPORIZHZHIA, UKRAINE",
-        "lat": 47.8507859,
-        "lng": 35.1182867
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
       },
-      "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b267bc90e00-1797684169.jpg?resize=1920%2C1440"
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 9,
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "Protest marks the worst clash between the armed group and the Lebanese state in nearly two decades.",
+      "mainLocation": {
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
+      },
+      "intensity": 62,
+      "color": "#34c759",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
     }
   ]
 }

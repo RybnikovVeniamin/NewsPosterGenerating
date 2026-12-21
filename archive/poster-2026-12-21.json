@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-21",
+  "displayDate": "DEC 21, 2026",
+  "bottomWord": "BRINKMANSHIP",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "mainLocation": {
+        "name": "WASHINGTON, D.C., UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 60,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "mainLocation": {
+        "name": "ODESA, UKRAINE",
+        "lat": 46.4843023,
+        "lng": 30.7322878
+      },
+      "intensity": 66,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
+    },
+    {
+      "id": 4,
+      "headline": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "mainLocation": {
+        "name": "DEIR EL-BALAH, PALESTINE",
+        "lat": 31.4559381,
+        "lng": 34.4002727
+      },
+      "intensity": 55,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 7,
+      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "description": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 62,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 9,
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "Protest marks the worst clash between the armed group and the Lebanese state in nearly two decades.",
+      "mainLocation": {
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
+      },
+      "intensity": 62,
+      "color": "#34c759",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+    }
+  ]
+}

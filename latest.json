@@ -1,77 +1,73 @@
 {
-  "date": "2026-12-21",
-  "displayDate": "DEC 21, 2026",
-  "bottomWord": "BRINKMANSHIP",
+  "date": "2026-12-22",
+  "displayDate": "DEC 22, 2026",
+  "bottomWord": "SHELTER",
   "stories": [
     {
       "id": 1,
-      "headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-      "description": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "headline": "Serbian police arrest former PM and eight others over corruption",
+      "description": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+      "mainLocation": {
+        "name": "BELGRADE, SERBIA",
+        "lat": 44.8153318,
+        "lng": 20.4456588
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b294822cf84c-1797867554.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "At least three killed after Israel shells UNRWA building in Gaza",
+      "description": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+      "mainLocation": {
+        "name": "GAZA CITY, PALESTINE",
+        "lat": 31.5220547,
+        "lng": 34.451318
+      },
+      "intensity": 55,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b293d73-1797864819.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+      "description": "Government faces uphill struggle to fulfil PM’s pledge to get rough sleepers off the streets in time for Christmas.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b293c8a-1797864586.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Trump administration proposes childcare funds for stay-at-home parents",
+      "description": "Trump administration proposes letting some stay-at-home parents receive federal childcare funds.",
       "mainLocation": {
         "name": "WASHINGTON, D.C., UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
-      "intensity": 60,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2802fcd1aab-1797784316.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 2,
-      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
-      "description": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
-      "mainLocation": {
-        "name": "ODESA, UKRAINE",
-        "lat": 46.4843023,
-        "lng": 30.7322878
-      },
-      "intensity": 66,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630"
-    },
-    {
-      "id": 4,
-      "headline": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-      "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
-      "mainLocation": {
-        "name": "DEIR EL-BALAH, PALESTINE",
-        "lat": 31.4559381,
-        "lng": 34.4002727
-      },
-      "intensity": 55,
+      "intensity": 45,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440"
+      "url": "https://apnews.com/article/trump-rfk-parents-children-stay-at-home-cc65ab91d5a98112304d3a59cb67aa22",
+      "imageUrl": "https://dims.apnews.com/dims4/default/f5efe75/2147483647/strip/false/crop/7049x4700+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1f%2Fff%2Ffcbe3096d922651639f83880f7c4%2Faeac82f85d564178a93bfa54c6cd00d9"
     },
     {
       "id": 7,
-      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "description": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-      "mainLocation": {
-        "name": "HAVANA, CUBA",
-        "lat": 23.135305,
-        "lng": -82.3589631
-      },
-      "intensity": 62,
+      "headline": "“Fighting fire with fire”: AI agents take on the scammers",
+      "description": "Scam fighters deploy AI agents to bait fraudsters and extract their bank and crypto account details.",
+      "mainLocation": null,
+      "intensity": 45,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 9,
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "description": "Protest marks the worst clash between the armed group and the Lebanese state in nearly two decades.",
-      "mainLocation": {
-        "name": "BEIRUT, LEBANON",
-        "lat": 33.8892265,
-        "lng": 35.5025585
-      },
-      "intensity": 62,
-      "color": "#34c759",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
+      "url": "https://apnews.com/projects/ai-scam-personas/",
+      "imageUrl": "https://apnews.com/projects/ai-scam-personas/AI-Scam-Personas-Share-Image.jpg"
     }
   ]
 }

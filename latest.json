@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-23",
-  "displayDate": "DEC 23, 2026",
-  "bottomWord": "FRACTURE",
+  "date": "2026-12-24",
+  "displayDate": "DEC 24, 2026",
+  "bottomWord": "ENTRENCHMENT",
   "stories": [
     {
       "id": 1,
-      "headline": "India’s coal mine disaster: Families clash with government over delays",
-      "description": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-      "mainLocation": {
-        "name": "NEW DELHI, INDIA",
-        "lat": 28.6138954,
-        "lng": 77.2090057
-      },
-      "intensity": 52,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a7e61a73f-1797946977.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 3,
-      "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "description": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+      "headline": "Trump to sign 5-year farm bill into law",
+      "description": "Trump will sign a farm bill Wednesday expanding ethanol use and strengthening farmers' safety net.",
       "mainLocation": {
         "name": "WASHINGTON, UNITED STATES",
         "lat": 38.8950982,
         "lng": -77.0363849
       },
       "intensity": 55,
-      "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-25T120236Z_1414124486_RC2BAOAU0ISE_RTRMADP_3_IRAN-CRISIS-SAUDI-1797949826.jpg?resize=1200%2C630"
+      "color": "#ff2d55",
+      "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
+      "imageUrl": "https://dims.apnews.com/dims4/default/0ade4c5/2147483647/strip/false/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa5%2F2d%2Fa4f97a9f2934524e35425b2ce049%2F982d812d8a0f478181673756fcf396f3"
     },
     {
-      "id": 7,
-      "headline": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-      "description": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+      "id": 3,
+      "headline": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+      "description": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
       "mainLocation": {
-        "name": "TEHRAN, IRAN",
-        "lat": 35.6892523,
-        "lng": 51.3896004
+        "name": "GAZA CITY, PALESTINE",
+        "lat": 31.5220547,
+        "lng": 34.451318
+      },
+      "intensity": 55,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261221-43418830-43418821-ISRAELI_STRIKE_ON_SHATI_REFUGEE_CAMP_WOUNDS_CIVILIANS_IN_GAZA_CITY-1797946634.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "French students from Jewish schools ‘volunteered at Israeli bases’",
+      "description": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+      "mainLocation": {
+        "name": "PARIS, FRANCE",
+        "lat": 48.8588897,
+        "lng": 2.320041
       },
       "intensity": 45,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2a621943c3-1797939737.jpg?resize=1920%2C1440"
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260719__C2KZ74L__v1__HighRes__PalestinianIsraelConflict-1-1798033497.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+      "description": "Analysts say new Israeli prime minister set for predecessor’s policy continuity, with likely exception of Syria.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 62,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440"
     },
     {
       "id": 8,
-      "headline": "Israeli drone strike kills three in central Gaza",
-      "description": "This is a breaking news story.",
+      "headline": "Reform UK' Nigel Farage to receive state-funded armed security",
+      "description": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
       "mainLocation": {
-        "name": "DEIR AL-BALAH, PALESTINE",
-        "lat": 31.4102195,
-        "lng": 34.3599475
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
       },
-      "intensity": 58,
+      "intensity": 55,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C630"
-    },
-    {
-      "id": 11,
-      "headline": "Enemies on Yemen’s battlefield, loving brothers on the phone",
-      "description": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen’s war.",
-      "mainLocation": {
-        "name": "SANAA, YEMEN",
-        "lat": 15.35,
-        "lng": 44.2
-      },
-      "intensity": 42,
-      "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261026__D4GV6KE__v1__HighRes__YemenSaudiIsranUsIsraelWar-1797933589.jpg?resize=1920%2C1440"
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg"
     }
   ]
 }

@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-24",
-  "displayDate": "DEC 24, 2026",
-  "bottomWord": "ENTRENCHMENT",
+  "date": "2026-12-25",
+  "displayDate": "DEC 25, 2026",
+  "bottomWord": "REALIGNMENT",
   "stories": [
     {
-      "id": 1,
-      "headline": "Trump to sign 5-year farm bill into law",
-      "description": "Trump will sign a farm bill Wednesday expanding ethanol use and strengthening farmers' safety net.",
+      "id": 2,
+      "headline": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "description": "Syria’s Internal Security Forces say blast took place ‘in a taxi’ in the Mezzeh district.",
       "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
-        "lat": 38.8950982,
-        "lng": -77.0363849
+        "name": "DAMASCUS, SYRIA",
+        "lat": 33.5130695,
+        "lng": 36.3095814
       },
-      "intensity": 55,
-      "color": "#ff2d55",
-      "url": "https://apnews.com/article/farm-bill-trump-signing-ethanol-labeling-1334fb1bff422873274ccdbed3045bc5",
-      "imageUrl": "https://dims.apnews.com/dims4/default/0ade4c5/2147483647/strip/false/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa5%2F2d%2Fa4f97a9f2934524e35425b2ce049%2F982d812d8a0f478181673756fcf396f3"
+      "intensity": 45,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2020/09/breaking-news%402x.png?resize=1200%2C630"
     },
     {
       "id": 3,
-      "headline": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "description": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+      "headline": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "description": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
       "mainLocation": {
-        "name": "GAZA CITY, PALESTINE",
-        "lat": 31.5220547,
-        "lng": 34.451318
+        "name": "ANKARA, TURKEY",
+        "lat": 39.9207759,
+        "lng": 32.8540497
       },
-      "intensity": 55,
+      "intensity": 62,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261221-43418830-43418821-ISRAELI_STRIKE_ON_SHATI_REFUGEE_CAMP_WOUNDS_CIVILIANS_IN_GAZA_CITY-1797946634.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d30ce031b-1798123726.jpg?resize=1920%2C1440"
     },
     {
       "id": 4,
-      "headline": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "description": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+      "headline": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "description": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
       "mainLocation": {
-        "name": "PARIS, FRANCE",
-        "lat": 48.8588897,
-        "lng": 2.320041
+        "name": "KYIV, UKRAINE",
+        "lat": 50.4500336,
+        "lng": 30.5241361
       },
-      "intensity": 45,
+      "intensity": 62,
       "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260719__C2KZ74L__v1__HighRes__PalestinianIsraelConflict-1-1798033497.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c74af-1795978415.jpg?resize=1920%2C1440"
     },
     {
       "id": 5,
-      "headline": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "description": "Analysts say new Israeli prime minister set for predecessor’s policy continuity, with likely exception of Syria.",
+      "headline": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+      "description": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
       "mainLocation": {
-        "name": "JERUSALEM, ISRAEL",
-        "lat": 31.7788472,
-        "lng": 35.2257856
+        "name": "BAGHDAD, IRAQ",
+        "lat": 33.3061701,
+        "lng": 44.3872213
       },
-      "intensity": 62,
+      "intensity": 58,
       "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b294f6f9e2d-1797869423.jpg?resize=1920%2C1440"
     },
     {
-      "id": 8,
-      "headline": "Reform UK' Nigel Farage to receive state-funded armed security",
-      "description": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+      "id": 6,
+      "headline": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "description": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
       "mainLocation": {
-        "name": "LONDON, UNITED KINGDOM",
-        "lat": 51.5074456,
-        "lng": -0.1277653
+        "name": "BETHLEHEM, PALESTINE",
+        "lat": 31.7059524,
+        "lng": 35.1877135
       },
-      "intensity": 55,
-      "color": "#ffb800",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6804/live/0076e660-c8a4-11f1-929c-0b57deb4f9df.jpg"
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2d102fb1551-1798115375.jpg?resize=1200%2C675"
     }
   ]
 }

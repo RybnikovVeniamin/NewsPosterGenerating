@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-26",
+  "displayDate": "DEC 26, 2026",
+  "bottomWord": "FRAGILITY",
+  "stories": [
+    {
+      "id": 2,
+      "headline": "King's Christmas broadcast: Technology must never eclipse light of humanity",
+      "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 45,
+      "color": "#ff6b35",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": 3,
+      "headline": "Finland says it likely shot down an armed Russian cruise missile",
+      "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+      "mainLocation": {
+        "name": "HELSINKI, FINLAND",
+        "lat": 60.1666204,
+        "lng": 24.9435408
+      },
+      "intensity": 72,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 4,
+      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "description": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+      "mainLocation": {
+        "name": "BEIJING, CHINA",
+        "lat": 39.9057136,
+        "lng": 116.3912972
+      },
+      "intensity": 55,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e860c8a37-1798211084.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Russia says ceasefire holding as both sides report thousands of violations",
+      "description": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "mainLocation": {
+        "name": "MOSCOW, RUSSIA",
+        "lat": 55.625578,
+        "lng": 37.6063916
+      },
+      "intensity": 78,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T081850Z_325935569_RC2HEPANLCWM_RTRMADP_3_CHRISTMAS-SEASON-UKRAINE-1798200602.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 7,
+      "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 78,
+      "color": "#ff6b35",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg"
+    }
+  ]
+}

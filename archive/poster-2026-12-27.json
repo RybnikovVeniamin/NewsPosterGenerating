@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "displayDate": "DEC 27, 2026",
+  "bottomWord": "VIGILANCE",
+  "stories": [
+    {
+      "id": 3,
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "description": "Finland's defence minister said the suspected violation is being taken seriously and investigated.",
+      "mainLocation": {
+        "name": "HELSINKI, FINLAND",
+        "lat": 60.1666204,
+        "lng": 24.9435408
+      },
+      "intensity": 68,
+      "color": "#ffb800",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+    },
+    {
+      "id": 4,
+      "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "description": "The number of people killed in Israeli attacks across Gaza since last year’s ‘ceasefire’ has exceeded 1,830.",
+      "mainLocation": {
+        "name": "GAZA CITY, PALESTINE",
+        "lat": 31.5220547,
+        "lng": 34.451318
+      },
+      "intensity": 52,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "What to expect as Serbia heads to key presidential election?",
+      "description": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
+      "mainLocation": {
+        "name": "BELGRADE, SERBIA",
+        "lat": 44.8153318,
+        "lng": 20.4456588
+      },
+      "intensity": 52,
+      "color": "#5ac8fa",
+      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T091030Z_132532278_RC2RDPARCR25_RTRMADP_3_SERBIA-POLITICS-1798287219.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 6,
+      "headline": "In Oklahoma City and elsewhere, women and kids account for more recent migrants",
+      "description": "AP analysis shows more women and children are crossing the U.S. border, a shift from mostly men.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 45,
+      "color": "#ff2d55",
+      "url": "https://apnews.com/article/oklahoma-asylum-women-children-border-guatemala-mexico-af83723b5d7b134f7ee4e273cbf92168",
+      "imageUrl": "https://dims.apnews.com/dims4/default/37a6b1e/2147483647/strip/false/crop/6489x4326+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F81%2Fbf%2F2b83fee73ad830f084aa3cd33510%2F07a8c2c69c4047bfa296ac49846b3075"
+    },
+    {
+      "id": 7,
+      "headline": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+      "description": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+      "mainLocation": {
+        "name": "BAGHDAD, IRAQ",
+        "lat": 33.3061701,
+        "lng": 44.3872213
+      },
+      "intensity": 55,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440"
+    }
+  ]
+}

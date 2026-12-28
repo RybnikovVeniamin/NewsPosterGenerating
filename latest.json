@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-27",
-  "displayDate": "DEC 27, 2026",
-  "bottomWord": "VIGILANCE",
+  "date": "2026-12-28",
+  "displayDate": "DEC 28, 2026",
+  "bottomWord": "RESTRAINT",
   "stories": [
     {
-      "id": 3,
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "description": "Finland's defence minister said the suspected violation is being taken seriously and investigated.",
+      "id": 1,
+      "headline": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "description": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
       "mainLocation": {
-        "name": "HELSINKI, FINLAND",
-        "lat": 60.1666204,
-        "lng": 24.9435408
+        "name": "GEORGETOWN, GUYANA",
+        "lat": 6.8032561,
+        "lng": -58.1455403
       },
-      "intensity": 68,
-      "color": "#ffb800",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg"
+      "intensity": 62,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=1920%2C1440"
     },
     {
-      "id": 4,
-      "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-      "description": "The number of people killed in Israeli attacks across Gaza since last year’s ‘ceasefire’ has exceeded 1,830.",
+      "id": 7,
+      "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "description": "At least 12 dead in 48 hours as experts link El Niño to heavier Himalayan snowfall.",
+      "mainLocation": {
+        "name": "KATHMANDU, NEPAL",
+        "lat": 27.708317,
+        "lng": 85.3205817
+      },
+      "intensity": 52,
+      "color": "#ff6b35",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": 8,
+      "headline": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+      "description": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
       "mainLocation": {
         "name": "GAZA CITY, PALESTINE",
         "lat": 31.5220547,
         "lng": 34.451318
       },
-      "intensity": 52,
-      "color": "#34c759",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2faf9b0cc8-1798287259.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 5,
-      "headline": "What to expect as Serbia heads to key presidential election?",
-      "description": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-      "mainLocation": {
-        "name": "BELGRADE, SERBIA",
-        "lat": 44.8153318,
-        "lng": 20.4456588
-      },
-      "intensity": 52,
-      "color": "#5ac8fa",
-      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T091030Z_132532278_RC2RDPARCR25_RTRMADP_3_SERBIA-POLITICS-1798287219.jpg?resize=1920%2C1440"
-    },
-    {
-      "id": 6,
-      "headline": "In Oklahoma City and elsewhere, women and kids account for more recent migrants",
-      "description": "AP analysis shows more women and children are crossing the U.S. border, a shift from mostly men.",
-      "mainLocation": {
-        "name": "WASHINGTON, UNITED STATES",
-        "lat": 38.8950982,
-        "lng": -77.0363849
-      },
       "intensity": 45,
-      "color": "#ff2d55",
-      "url": "https://apnews.com/article/oklahoma-asylum-women-children-border-guatemala-mexico-af83723b5d7b134f7ee4e273cbf92168",
-      "imageUrl": "https://dims.apnews.com/dims4/default/37a6b1e/2147483647/strip/false/crop/6489x4326+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F81%2Fbf%2F2b83fee73ad830f084aa3cd33510%2F07a8c2c69c4047bfa296ac49846b3075"
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A3149-copy-1798362947.jpeg?resize=1920%2C1440"
     },
     {
-      "id": 7,
-      "headline": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-      "description": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+      "id": 9,
+      "headline": "Tracking the US warship spotted off Cuba",
+      "description": "On December 24 and 25, Al Jazeera tracked the USS Hershel ‘Woody’ Williams as it approached the Cuban coast.",
       "mainLocation": {
-        "name": "BAGHDAD, IRAQ",
-        "lat": 33.3061701,
-        "lng": 44.3872213
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
       },
       "intensity": 55,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440"
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250826.jpg?resize=1200%2C675"
+    },
+    {
+      "id": 11,
+      "headline": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+      "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+      "mainLocation": {
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
+      },
+      "intensity": 62,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b30e738182c-1798367032.jpg?resize=1920%2C1440"
     }
   ]
 }

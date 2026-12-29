@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-29",
+  "displayDate": "DEC 29, 2026",
+  "bottomWord": "RECKONING",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+      "description": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
+      "mainLocation": {
+        "name": "EL FASHER, SUDAN",
+        "lat": 13.6238244,
+        "lng": 25.3555559
+      },
+      "intensity": 50,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/s2-1798455838.jpg?resize=1920%2C1280&quality=80"
+    },
+    {
+      "id": 2,
+      "headline": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "description": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 55,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b327ea9-1798471337.jpg?resize=1200%2C675"
+    },
+    {
+      "id": 17,
+      "headline": "Alcohol-related liver disease hospital care rising sharply for over-60s in England",
+      "description": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 42,
+      "color": "#ff6b35",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": 18,
+      "headline": "Japan executes two death-row inmates",
+      "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "mainLocation": {
+        "name": "TOKYO, JAPAN",
+        "lat": 35.6768601,
+        "lng": 139.7638947
+      },
+      "intensity": 48,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424"
+    },
+    {
+      "id": 23,
+      "headline": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "description": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
+      "mainLocation": {
+        "name": "BEIRUT, LEBANON",
+        "lat": 33.8892265,
+        "lng": 35.5025585
+      },
+      "intensity": 85,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26342427100972-1797152246.jpg?resize=1920%2C1440"
+    }
+  ]
+}

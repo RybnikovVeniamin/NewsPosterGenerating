@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "displayDate": "DEC 31, 2026",
+  "bottomWord": "SOVEREIGNTY",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "President Díaz-Canel says Cuba 'will not kneel before the empire'",
+      "description": "Cuba's president stays defiant two days after a US military strike on a Havana shipyard.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 80,
+      "color": "#ff2d55",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "id": 2,
+      "headline": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "mainLocation": {
+        "name": "BAGHDAD, IRAQ",
+        "lat": 33.3061701,
+        "lng": 44.3872213
+      },
+      "intensity": 52,
+      "color": "#ff6b35",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Trump designates Tulsa Race Massacre site a national monument",
+      "description": "Trump designated the 1921 Tulsa Race Massacre site a national monument under Park Service protection.",
+      "mainLocation": {
+        "name": "TULSA, UNITED STATES",
+        "lat": 36.1563122,
+        "lng": -95.9927516
+      },
+      "intensity": 48,
+      "color": "#ffb800",
+      "url": "https://apnews.com/article/tulsa-race-massacre-trump-national-monument-7a3ecb63a9c2a08d95d30cd88544bab4",
+      "imageUrl": "https://dims.apnews.com/dims4/default/0200de2/2147483647/strip/false/crop/5686x3791+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F14%2F4d%2F3534ac7b1b424dfb23b03c501e0c%2F056ead95593c4a1b96d970ef1eb4c6fb"
+    },
+    {
+      "id": 4,
+      "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "description": "Sudan’s foreign minister told Al Jazeera that they have ‘neutralised’ the group that attacked its border with Ethiopia.",
+      "mainLocation": {
+        "name": "KHARTOUM, SUDAN",
+        "lat": 15.5635972,
+        "lng": 32.5349123
+      },
+      "intensity": 55,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 8,
+      "headline": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+      "description": "Yair Fink, a Democrats party lawmaker, says appointment of ‘convicted terrorist’ as head of committee ‘makes no sense’.",
+      "mainLocation": {
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
+      },
+      "intensity": 45,
+      "color": "#ffb800",
+      "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1ad56a-1796920682.jpg?resize=1920%2C1440"
+    }
+  ]
+}

@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-30",
-  "displayDate": "DEC 30, 2026",
-  "bottomWord": "DEFIANCE",
+  "date": "2026-12-31",
+  "displayDate": "DEC 31, 2026",
+  "bottomWord": "SOVEREIGNTY",
   "stories": [
     {
       "id": 1,
-      "headline": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-      "description": "The statement, signed by each country’s top diplomat, signals deepening ties amid growing global uncertainty.",
+      "headline": "President Díaz-Canel says Cuba 'will not kneel before the empire'",
+      "description": "Cuba's president stays defiant two days after a US military strike on a Havana shipyard.",
       "mainLocation": {
         "name": "HAVANA, CUBA",
         "lat": 23.135305,
         "lng": -82.3589631
       },
-      "intensity": 82,
+      "intensity": 80,
       "color": "#ff2d55",
-      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d09f-1798557855.jpg?resize=1920%2C1440"
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "id": 2,
-      "headline": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-      "description": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+      "headline": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "description": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
       "mainLocation": {
-        "name": "LONDON, UNITED KINGDOM",
-        "lat": 51.5074456,
-        "lng": -0.1277653
+        "name": "BAGHDAD, IRAQ",
+        "lat": 33.3061701,
+        "lng": 44.3872213
       },
-      "intensity": 85,
+      "intensity": 52,
       "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b33d71708-1798559511.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-20T101651Z_161461879_RC2MROAY9LFL_RTRMADP_3_IRAQ-SECURITY-1798637115.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 3,
+      "headline": "Trump designates Tulsa Race Massacre site a national monument",
+      "description": "Trump designated the 1921 Tulsa Race Massacre site a national monument under Park Service protection.",
+      "mainLocation": {
+        "name": "TULSA, UNITED STATES",
+        "lat": 36.1563122,
+        "lng": -95.9927516
+      },
+      "intensity": 48,
+      "color": "#ffb800",
+      "url": "https://apnews.com/article/tulsa-race-massacre-trump-national-monument-7a3ecb63a9c2a08d95d30cd88544bab4",
+      "imageUrl": "https://dims.apnews.com/dims4/default/0200de2/2147483647/strip/false/crop/5686x3791+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F14%2F4d%2F3534ac7b1b424dfb23b03c501e0c%2F056ead95593c4a1b96d970ef1eb4c6fb"
     },
     {
       "id": 4,
-      "headline": "Israel’s attorney general warns of dangerous incitement against Arabs",
-      "description": "Israel's attorney general warned of \"dangerous\" incitement against Arabs at a Tel Aviv conference.",
+      "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "description": "Sudan’s foreign minister told Al Jazeera that they have ‘neutralised’ the group that attacked its border with Ethiopia.",
       "mainLocation": {
-        "name": "TEL AVIV, ISRAEL",
-        "lat": 32.0852997,
-        "lng": 34.7818064
+        "name": "KHARTOUM, SUDAN",
+        "lat": 15.5635972,
+        "lng": 32.5349123
       },
-      "intensity": 45,
+      "intensity": 55,
       "color": "#34c759",
-      "url": "https://apnews.com/article/israel-attorney-general-arabs-incitement-netanyahu-eisenkot-4ea8bad3d16cf63e440880a7193d4de3",
-      "imageUrl": "https://dims.apnews.com/dims4/default/7a7abf0/2147483647/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fae%2F83%2F4b4f74a4141b4d9f13b44a6fd1b2%2F59e27ab6262e4b28a01ef16ad8c12ffd"
-    },
-    {
-      "id": 7,
-      "headline": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-      "description": "Chile’s environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-      "mainLocation": {
-        "name": "SANTIAGO, CHILE",
-        "lat": -33.4376995,
-        "lng": -70.6510671
-      },
-      "intensity": 42,
-      "color": "#ff6b35",
-      "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c2a09a2a3-1798056457.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3513ce93bf-1798640590.jpg?resize=1920%2C1440"
     },
     {
       "id": 8,
-      "headline": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "description": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+      "headline": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+      "description": "Yair Fink, a Democrats party lawmaker, says appointment of ‘convicted terrorist’ as head of committee ‘makes no sense’.",
       "mainLocation": {
-        "name": "TEHRAN, IRAN",
-        "lat": 35.6892523,
-        "lng": 51.3896004
+        "name": "JERUSALEM, ISRAEL",
+        "lat": 31.7788472,
+        "lng": 35.2257856
       },
-      "intensity": 55,
+      "intensity": 45,
       "color": "#ffb800",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
-      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314ec0-1798393536.jpg?resize=1920%2C1440"
+      "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1ad56a-1796920682.jpg?resize=1920%2C1440"
     }
   ]
 }

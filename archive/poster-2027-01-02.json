@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-02",
+  "displayDate": "JAN 2, 2027",
+  "bottomWord": "THRESHOLD",
+  "stories": [
+    {
+      "id": 1,
+      "headline": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+      "description": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+      "mainLocation": {
+        "name": "WASHINGTON, UNITED STATES",
+        "lat": 38.8950982,
+        "lng": -77.0363849
+      },
+      "intensity": 55,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36e272aac7f-1798759026.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 2,
+      "headline": "US intel agencies brief Congress on Cuba’s drone program",
+      "description": "US intel briefed Congress on Cuba's drone program but found no imminent threat before Trump's strike.",
+      "mainLocation": {
+        "name": "HAVANA, CUBA",
+        "lat": 23.135305,
+        "lng": -82.3589631
+      },
+      "intensity": 85,
+      "color": "#ff6b35",
+      "url": "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799",
+      "imageUrl": "https://dims.apnews.com/dims4/default/3eafa0c/2147483647/strip/false/crop/4896x3264+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F5a%2F57%2F65e938deed4bb33aa130a1938785%2F683b21075b574ae0b89c892231d63901"
+    },
+    {
+      "id": 4,
+      "headline": "Tens of thousands rally in Istanbul in support of Palestine",
+      "description": "Fourth New Year’s Day rally in Turkiye calls for end to Israel’s genocidal war in Gaza.",
+      "mainLocation": {
+        "name": "ISTANBUL, TURKEY",
+        "lat": 41.006381,
+        "lng": 28.9758715
+      },
+      "intensity": 52,
+      "color": "#34c759",
+      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440"
+    },
+    {
+      "id": 5,
+      "headline": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+      "description": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+      "mainLocation": {
+        "name": "KYIV, UKRAINE",
+        "lat": 50.4500336,
+        "lng": 30.5241361
+      },
+      "intensity": 58,
+      "color": "#5ac8fa",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": 6,
+      "headline": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+      "description": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+      "mainLocation": {
+        "name": "LONDON, UNITED KINGDOM",
+        "lat": 51.5074456,
+        "lng": -0.1277653
+      },
+      "intensity": 52,
+      "color": "#ff2d55",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain",
+      "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1920%2C1440"
+    }
+  ]
+}
